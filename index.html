@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore two HopEra headphone series: Vibes wraparound bone conduction headphones and Opera separate earpieces.">
+<title>HopEra — Hear your rhythm. Hear the world.</title>
+<style>
+:root{color-scheme:light;--ink:#17231c;--lime:#d9ff52;--paper:#f6f7ef;--line:#d4dbcd}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,sans-serif;background:var(--paper);color:var(--ink)}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:3px solid #769519;outline-offset:5px}.wrap{width:min(100% - 96px,1320px);margin:auto}.header{background:#111d17;color:#fff}.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-weight:900;font-size:1.65rem;letter-spacing:-.07em}.logo i{color:var(--lime);font-style:normal}.links{display:flex;gap:34px;font-size:.9rem}.links a:hover{color:var(--lime)}.btn{display:inline-flex;justify-content:center;align-items:center;min-height:46px;padding:0 20px;border-radius:5px;background:var(--lime);color:#182512;font-weight:750;font-size:.9rem}.btn:hover{background:#ebff9f}.hero{position:relative;isolation:isolate;background:#121f19;color:white;min-height:640px;display:grid;align-items:center;overflow:hidden}.hero img,.shade{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.hero img{object-fit:cover;object-position:center 46%}.shade{background:linear-gradient(90deg,#101c17 0%,rgba(16,28,23,.93) 21%,rgba(16,28,23,.55) 48%,transparent 75%)}.hero .wrap{padding-block:80px}.label{display:flex;align-items:center;gap:10px;color:var(--lime);font-size:.85rem;letter-spacing:.13em;font-weight:750}.label::before{content:"";width:20px;height:2px;background:currentColor}.hero h1{font-size:clamp(2.9rem,5.9vw,5.9rem);line-height:1.04;letter-spacing:-.075em;margin:23px 0}.hero h1 span{color:var(--lime)}.hero p{max-width:360px;color:#e1e8df;margin:0 0 28px}.caption{position:absolute;bottom:12px;right:24px;font-size:.8rem;color:white;text-shadow:0 1px 4px black}.strip{background:var(--lime);padding:13px 0;font-size:.9rem;font-weight:700}.strip .wrap{display:flex;justify-content:center;gap:clamp(15px,7vw,115px);text-align:center}.section{padding-block:84px}.kicker{color:#4a6338;font-weight:800;letter-spacing:.13em;font-size:.85rem;margin:0 0 8px}h2{font-size:clamp(2.2rem,5vw,4rem);letter-spacing:-.07em;line-height:1.1;margin:0 0 24px}.product-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,92px);align-items:center}figure{margin:0}figure img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;background:#c0cbbb;border-radius:8px}figcaption{color:#54614e;font-size:.82rem;margin-top:8px}.features{padding:0;margin:24px 0 0;list-style:none}.features li{padding:12px 0;border-top:1px solid var(--line)}.features strong{display:block}.features span,.bodycopy{color:#485748}.scenes{background:#e8ede2}.scene-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.scene-grid article{padding:24px;border:1px solid #c5cfbf;border-radius:8px}.scene-grid h3{margin:0 0 6px;font-size:1.25rem}.scene-grid p{margin:0;color:#485748}.faq{max-width:860px}.faq details{border-top:1px solid var(--line);padding:14px 0}.faq details:last-child{border-bottom:1px solid var(--line)}summary{font-weight:700;cursor:pointer;padding:3px 0}.faq details p{margin:8px 0;color:#485748}.footer{background:#111d17;color:white;padding:32px 0}.footer .wrap{display:flex;justify-content:space-between;gap:16px;align-items:center}.footer small{color:#c8d2c7}@media(max-width:740px){.wrap{width:calc(100% - 36px)}.links{display:none}.nav{min-height:62px}.hero{min-height:640px;align-items:end}.hero img{object-position:65% top}.shade{background:linear-gradient(0deg,#101c17 2%,rgba(16,28,23,.86) 34%,transparent 75%)}.hero .wrap{padding:265px 0 53px}.hero h1{font-size:clamp(2rem,8.3vw,3.8rem)}.section{padding-block:56px}.product-grid,.scene-grid{grid-template-columns:1fr}.strip .wrap{gap:12px}.footer .wrap{align-items:flex-start;flex-direction:column}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.series-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.series-grid article{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(24px,4vw,44px);border-radius:8px;background:#e8ede2}
+.series-grid article:first-child{background:#17271d;color:#f6f7ef}
+.series-grid h3{font-size:clamp(2.4rem,5vw,4.2rem);letter-spacing:-.07em;line-height:1;margin:0 0 16px}
+.series-grid p{margin:0 0 12px;max-width:34ch}
+.series-grid .format{font-weight:750}
+.series-grid article:first-child .format{color:var(--lime)}
+.series-grid .btn{margin-top:12px}
+#series{padding-bottom:0}
+@media(max-width:740px){.series-grid{grid-template-columns:1fr}}
+.hero [hidden]{display:none}
+.hero .caption{bottom:60px}
+.hero-pages{display:flex;flex-wrap:wrap;gap:6px;position:absolute;bottom:12px;left:max(18px,calc((100% - min(100% - 96px,1320px))/2));right:18px}
+.hero-pages button{font:inherit;font-size:.85rem;min-height:40px;padding:4px 12px;border-radius:5px;border:1px solid #ffffff70;background:#17231ce8;color:white;cursor:pointer}
+.hero-pages button[aria-pressed="true"]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.hero-pages button:focus-visible{outline:3px solid white;outline-offset:2px}
+@media(max-width:740px){.hero .wrap{padding-bottom:110px}.hero-pages{left:18px}}
+@media(max-width:360px){.hero-pages button{padding-inline:8px}.hero .caption{bottom:62px}}
+.header{position:relative;z-index:2}
+.links{align-items:center}
+.product-menu{position:relative}
+.product-toggle{display:flex;align-items:center;gap:9px;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.product-toggle:is(:hover,[aria-expanded="true"]){color:var(--lime)}
+.product-toggle:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+.product-toggle span{width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px)}
+.product-dropdown{position:absolute;top:100%;left:50%;width:min(250px,calc(100vw - 36px));transform:translateX(-50%);padding-top:8px}
+.product-dropdown-panel{background:#18271e;border:1px solid #425343;border-radius:8px;padding:6px;box-shadow:0 10px 28px #0005}
+.product-dropdown-panel a{display:block;padding:8px 12px;border-radius:5px}
+.product-dropdown-panel a:is(:hover,:focus-visible){background:#293b2f;color:var(--lime)}
+.product-dropdown-panel small{display:block;color:#d9e3d7;font-size:.82rem}
+@media(max-width:740px){.nav{gap:8px}.links{display:flex;gap:0}.links>a{display:none}}
+</style>
+<script src="shop.js" defer></script>
+</head>
+<body>
+<header class="header" id="top"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="#top">Hop<i>Era</i></a><div class="links"><div class="product-menu">
+  <button class="product-toggle" type="button" aria-expanded="false" aria-controls="product-menu-links">Products <span aria-hidden="true"></span></button>
+  <div class="product-dropdown" id="product-menu-links" hidden>
+    <div class="product-dropdown-panel">
+      <a href="vibes.html"><strong>Vibes</strong><small>Wraparound bone conduction</small></a>
+      <a href="opera.html"><strong>Opera</strong><small>Two-piece bone conduction</small></a>
+    </div>
+  </div>
+</div><a href="#scenes">On the Move</a><a href="#faq">FAQ</a></div><a class="btn" href="cart.html">Cart (<span data-cart-count>0</span>)</a></nav></header>
+<main>
+<section class="hero" aria-label="HopEra lifestyle carousel" aria-roledescription="carousel">
+<div class="hero-slide" aria-label="Running" role="group"><img src="hero.jpg" alt="Concept image of a runner wearing open-ear bone conduction headphones" fetchpriority="high"><div class="shade"></div><div class="wrap"><div class="label">HopEra Headphones</div><h1>Hear your rhythm.<br><span>Hear the world.</span></h1><p>Meet Vibes and Opera, two HopEra headphone series with different ways to wear them.</p><a class="btn" href="#series">Meet Vibes and Opera</a></div><small class="caption">Lifestyle concept image</small></div>
+<div class="hero-slide" aria-label="Swimming" role="group" hidden>
+  <img src="swim.jpg" alt="Underwater swimmer with illustrated waves radiating from the headset" loading="lazy"><div class="shade"></div>
+  <div class="wrap"><div class="label">Swimming</div><h1>Beneath<br><span>the surface.</span></h1><p>A visual concept for sound in motion, with illustrated waves tracing the rhythm underwater.</p><a class="btn" href="#series">Meet Vibes and Opera</a></div>
+  <small class="caption">Concept scene · Water resistance unconfirmed</small>
+</div>
+<div class="hero-slide" aria-label="Hiking" role="group" hidden>
+  <img src="hike.jpg" alt="Hiker overlooking a green mountain valley" loading="lazy"><div class="shade"></div>
+  <div class="wrap"><div class="label">Hiking</div><h1>Take the<br><span>scenic route.</span></h1><p>One more ridge, one more song. Take your playlist out on the trail.</p><a class="btn" href="#series">Meet Vibes and Opera</a></div>
+  <small class="caption">Lifestyle concept image</small>
+</div>
+<div class="hero-slide" aria-label="Shower" role="group" hidden>
+  <img src="shower.jpg" alt="Steamy shower with warm light and water droplets" loading="lazy"><div class="shade"></div>
+  <div class="wrap"><div class="label">Shower</div><h1>Find your<br><span>afterglow.</span></h1><p>Warm light, drifting steam, and a track you want to play again.</p><a class="btn" href="#series">Meet Vibes and Opera</a></div>
+  <small class="caption">Concept scene · Water resistance unconfirmed</small>
+</div>
+<div class="hero-pages" role="group" aria-label="Choose a cover scene">
+  <button type="button" aria-pressed="true">Running</button>
+  <button type="button" aria-pressed="false">Swimming</button>
+  <button type="button" aria-pressed="false">Hiking</button>
+  <button type="button" aria-pressed="false">Shower</button>
+</div>
+</section>
+
+<section class="section wrap" id="series" aria-labelledby="series-title">
+  <h2 id="series-title">Products</h2>
+  <p class="bodycopy">Vibes connects both sides with one wraparound band. Opera gives each ear its own separate piece.</p>
+  <div class="series-grid">
+    <article>
+      <h3><a href="vibes.html">Vibes</a></h3>
+      <p class="format">Wraparound Bone Conduction Headphones</p>
+      <p>Two transducers connected by a single band that wraps behind your head.</p>
+      <p><strong>$199 USD</strong></p>
+      <a class="btn" href="vibes.html">Shop Vibes</a>
+    </article>
+    <article>
+      <h3><a href="opera.html">Opera</a></h3>
+      <p class="format">Two-Piece Bone Conduction Headphones</p>
+      <p>Two individual earpieces with no connecting band between them.</p>
+      <p><strong>$159 USD</strong></p>
+      <a class="btn" href="opera.html">Shop Opera</a>
+    </article>
+  </div>
+</section>
+<section class="section wrap product-grid" id="product"><figure><img src="product.jpg" alt="Concept rendering of charcoal bone conduction headphones with a wraparound band" loading="lazy"><figcaption>Vibes concept rendering</figcaption></figure><div><p class="kicker">Vibes Design</p><h2>Vibes</h2><p class="bodycopy">Vibes is a one-piece bone conduction headset. Slip the ear hooks over both ears and position the band behind your head. The transducers sit just in front of your ears, leaving your ear canals open.</p><ul class="features"><li><strong>In Front of the Ear</strong><span>Each transducer rests against the skin just ahead of the ear.</span></li><li><strong>Wraparound Fit</strong><span>Ear hooks follow the shape of your ears, and a connecting band wraps around the back of your head.</span></li></ul></div></section>
+<section class="section wrap product-grid" id="opera" aria-labelledby="opera-title">
+  <figure>
+    <img src="opera.jpg" alt="Concept rendering of two separate graphite Opera bone conduction earpieces with flat contact pads" loading="lazy">
+    <figcaption>Opera concept rendering</figcaption>
+  </figure>
+  <div>
+    <p class="kicker">Opera Design</p>
+    <h2 id="opera-title">Opera</h2>
+    <p class="bodycopy">Opera is a two-piece bone conduction design, with one earpiece for each ear. You put each piece on individually, with no connecting band behind your head.</p>
+  </div>
+</section>
+<section class="section scenes" id="scenes"><div class="wrap"><p class="kicker">On the Move</p><h2>Where you might wear Vibes</h2><div class="scene-grid"><article><h3>Morning Runs</h3><p>Take a favorite playlist along for today’s route.</p></article><article><h3>Commutes</h3><p>Catch up on a podcast while staying tuned to station announcements and street sounds.</p></article><article><h3>Outdoor Walks</h3><p>Put on a favorite track and leave room for footsteps and the breeze.</p></article></div></div></section>
+<section class="section wrap faq" id="faq"><h2>FAQ</h2><details><summary>What is the difference between Vibes and Opera?</summary><p>Vibes is a one-piece bone conduction headset with a band behind the head. Opera has two separate earpieces that you put on one at a time.</p></details><details><summary>How does bone conduction work?</summary><p>The transducers turn audio signals into vibrations that travel through the bones of your skull to your inner ear.</p></details><details><summary>Can I hear my surroundings while listening?</summary><p>Keeping your ear canals open lets surrounding sounds reach your ears. How much you hear depends on playback volume and background noise.</p></details><details><summary>Where can I find models, specs, and pricing?</summary><p>Vibes is listed at $199 USD and Opera at $159 USD. Visit each product page for details. Full specifications and release dates are still to be announced.</p></details></section>
+</main>
+<footer class="footer"><div class="wrap"><a class="logo" href="#top">Hop<i>Era</i></a><small>© 2026 HopEra · Product Concept</small><a href="#top">Back to Top</a></div></footer>
+<script>
+const productMenu = document.querySelector('.product-menu');
+const productToggle = productMenu.querySelector('button');
+const dropdown = productMenu.querySelector('.product-dropdown');
+
+function setProductsOpen(open) {
+  productToggle.setAttribute('aria-expanded', String(open));
+  dropdown.hidden = !open;
+}
+
+productMenu.addEventListener('pointerenter', event => {
+  if (event.pointerType === 'mouse') setProductsOpen(true);
+});
+productMenu.addEventListener('pointerleave', event => {
+  if (event.pointerType === 'mouse' && !dropdown.contains(document.activeElement)) {
+    setProductsOpen(false);
+  }
+});
+productToggle.addEventListener('click', () => setProductsOpen(dropdown.hidden));
+productMenu.addEventListener('focusout', event => {
+  if (!productMenu.contains(event.relatedTarget) && !productMenu.matches(':hover')) {
+    setProductsOpen(false);
+  }
+});
+document.addEventListener('pointerdown', event => {
+  if (!productMenu.contains(event.target)) setProductsOpen(false);
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape' || dropdown.hidden) return;
+  if (productMenu.contains(document.activeElement)) productToggle.focus();
+  setProductsOpen(false);
+});
+
+const cover = document.querySelector('.hero');
+const slides = [...cover.querySelectorAll('.hero-slide')];
+const pages = [...cover.querySelectorAll('.hero-pages button')];
+
+function showScene(index) {
+  slides.forEach((slide, position) => {
+    slide.hidden = position !== index;
+    pages[position].setAttribute('aria-pressed', String(position === index));
+  });
+}
+
+pages.forEach((button, index) => {
+  button.addEventListener('click', () => showScene(index));
+  button.addEventListener('keydown', (event) => {
+    const direction = {ArrowLeft: -1, ArrowRight: 1}[event.key];
+    if (!direction) return;
+    event.preventDefault();
+    const next = (index + direction + pages.length) % pages.length;
+    showScene(next);
+    pages[next].focus();
+  });
+});
+</script>
+</body></html>

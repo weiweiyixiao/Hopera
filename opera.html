@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Opera — HopEra</title>
+<link rel="stylesheet" href="shop.css">
+<script src="shop.js" defer></script>
+</head>
+<body>
+<header><nav class="shop-nav" aria-label="Main navigation">
+  <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
+  <div class="shop-links"><a href="vibes.html">Vibes</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+</nav></header>
+<main class="shop-wrap">
+<a href="index.html#series">All Products</a>
+  <article class="shop-product">
+    <figure><img src="opera.jpg" alt="Opera two-piece bone conduction headphones concept rendering"><figcaption>Opera concept rendering</figcaption></figure>
+    <div>
+      <h1>Opera</h1>
+      <p><strong>Two-Piece Bone Conduction Headphones</strong></p>
+      <p class="shop-price">$159 <span class="muted">USD</span></p>
+      <p>Opera uses two independently worn bone conduction earpieces. Place one over each ear, with the contact pads resting just ahead of the ears. Each side sits on its own, leaving the back of your head free of a connecting band.</p>
+      <p><strong>Fit</strong> · Two separate earpieces, one for each ear.</p>
+      <form class="shop-options" data-product-form="opera">
+        
+        <div class="shop-purchase">
+          <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
+          <button class="shop-btn" type="submit">Add to Cart</button>
+        </div>
+      </form>
+      <p class="shop-status" role="status" data-cart-status></p>
+    </div>
+  </article>
+</main>
+</body>
+</html>

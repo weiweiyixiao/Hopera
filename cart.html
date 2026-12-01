@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shopping Cart — HopEra</title>
+<link rel="stylesheet" href="shop.css">
+<script src="shop.js" defer></script>
+</head>
+<body>
+<header><nav class="shop-nav" aria-label="Main navigation">
+  <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
+  <div class="shop-links"><a href="vibes.html">Vibes</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+</nav></header>
+<main class="shop-wrap">
+<h1>Shopping Cart</h1>
+  <p data-empty-cart>Your cart is empty.</p>
+  <div data-cart-list></div>
+  <div class="shop-summary" data-cart-summary hidden>
+    <p><strong>Subtotal <span data-subtotal></span> USD</strong></p>
+    <p class="muted">Prototype cart. Online checkout is unavailable.</p>
+  </div>
+  <p class="shop-status" role="status" data-cart-status></p>
+  <a class="shop-btn" href="index.html#series" data-continue>Continue Shopping</a>
+  <template id="cart-row">
+    <article class="shop-cart-row">
+      <div class="shop-cart-product"><img alt=""><div><h2><a></a></h2><div class="muted" data-variant></div><span data-unit-price></span></div></div>
+      <div><label>Qty <input type="number" min="1" max="99" step="1"></label><button class="shop-remove" type="button">Remove</button></div>
+      <strong data-line-total></strong>
+    </article>
+  </template>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibes — HopEra</title>
+<link rel="stylesheet" href="shop.css">
+<script src="shop.js" defer></script>
+</head>
+<body>
+<header><nav class="shop-nav" aria-label="Main navigation">
+  <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
+  <div class="shop-links"><a href="vibes.html">Vibes</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+</nav></header>
+<main class="shop-wrap">
+<a href="index.html#series">All Products</a>
+  <article class="shop-product">
+    <figure><img src="product.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption>Vibes concept rendering</figcaption></figure>
+    <div>
+      <h1>Vibes</h1>
+      <p><strong>Wraparound Bone Conduction Headphones</strong></p>
+      <p class="shop-price">$199 <span class="muted">USD</span></p>
+      <p>Vibes brings both sides together in a single wraparound headset. The connecting band follows the back of the head, and the transducers rest just in front of your ears to transmit sound through vibration. The open-ear fit leaves your ear canals clear.</p>
+      <p><strong>Fit</strong> · One-piece headset with ear hooks and a rear connecting band.</p>
+      <form class="shop-options" data-product-form="vibes">
+        <fieldset class="shop-colors">
+          <legend>Color <span class="shop-color-name" data-selected-color>Black</span></legend>
+          <div class="shop-swatches">
+            <label><input type="radio" name="color" value="Black" checked><span style="--swatch:#212529"></span>Black</label>
+            <label><input type="radio" name="color" value="Red"><span style="--swatch:#c5293a"></span>Red</label>
+            <label><input type="radio" name="color" value="Yellow"><span style="--swatch:#f5d43f"></span>Yellow</label>
+            <label><input type="radio" name="color" value="White"><span style="--swatch:#fff"></span>White</label>
+            <label><input type="radio" name="color" value="Orange"><span style="--swatch:#f27c2a"></span>Orange</label>
+            <label><input type="radio" name="color" value="Blue"><span style="--swatch:#2875c9"></span>Blue</label>
+            <label><input type="radio" name="color" value="Gray"><span style="--swatch:#838d93"></span>Gray</label>
+          </div>
+        </fieldset>
+        <fieldset class="shop-storage">
+          <legend>Onboard Music Storage</legend>
+          <div class="shop-storage-options">
+            <label><input type="radio" name="storage" value="16 GB" checked><span>16 GB</span></label>
+            <label><input type="radio" name="storage" value="32 GB"><span>32 GB</span></label>
+          </div>
+        </fieldset>
+        <p class="muted shop-config-note">Concept options. Final finishes, storage, and availability are pending confirmation.</p>
+        <div class="shop-purchase">
+          <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
+          <button class="shop-btn" type="submit">Add to Cart</button>
+        </div>
+      </form>
+      <p class="shop-status" role="status" data-cart-status></p>
+    </div>
+  </article>
+</main>
+</body>
+</html>
