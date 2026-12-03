@@ -26,19 +26,12 @@
 @media(max-width:360px){.hero-pages button{padding-inline:8px}.hero .caption{bottom:62px}}
 .header{position:relative;z-index:2}
 .links{align-items:center}
-.product-menu{position:relative}
-.product-toggle{display:flex;align-items:center;gap:9px;min-height:44px;padding:0;border:0;background:transparent;color:inherit;font:inherit;cursor:pointer}
-.product-toggle:is(:hover,[aria-expanded="true"]){color:var(--lime)}
-.product-toggle:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
-.product-toggle span{width:7px;height:7px;border-right:1px solid currentColor;border-bottom:1px solid currentColor;transform:rotate(45deg) translateY(-2px)}
-.product-dropdown{position:absolute;top:100%;left:50%;width:min(250px,calc(100vw - 36px));transform:translateX(-50%);padding-top:8px}
-.product-dropdown-panel{background:#18271e;border:1px solid #425343;border-radius:8px;padding:6px;box-shadow:0 10px 28px #0005}
-.product-dropdown-panel a{display:block;padding:8px 12px;border-radius:5px}
-.product-dropdown-panel a:is(:hover,:focus-visible){background:#293b2f;color:var(--lime)}
-.product-dropdown-panel small{display:block;color:#d9e3d7;font-size:.82rem}
 @media(max-width:740px){.nav{gap:8px}.links{display:flex;gap:0}.links>a{display:none}}
+.nav-actions,.home-footer-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+@media(max-width:430px){.nav-actions{gap:8px}.nav-actions .btn{padding-inline:10px}.nav-actions a{font-size:.85rem}}
 </style>
 <script src="shop.js" defer></script>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body>
 <header class="header" id="top"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="#top">Hop<i>Era</i></a><div class="links"><div class="product-menu">
@@ -50,7 +43,7 @@
       <a href="opera.html"><strong>Opera</strong><small>Two-piece fit</small></a>
     </div>
   </div>
-</div><a href="#scenes">On the Move</a><a href="#faq">FAQ</a></div><a class="btn" href="cart.html">Cart (<span data-cart-count>0</span>)</a></nav></header>
+</div><a href="#scenes">On the Move</a><a href="#faq">FAQ</a></div><div class="nav-actions"><a href="account.html">Account</a><a class="btn" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div></nav></header>
 <main>
 <section class="hero" aria-label="HopEra lifestyle carousel" aria-roledescription="carousel">
 <div class="hero-slide" aria-label="Running" role="group"><img src="hero.jpg" alt="Concept image of a runner wearing open-ear bone conduction headphones" fetchpriority="high"><div class="shade"></div><div class="wrap"><div class="label">HopEra Headphones</div><h1>Hear your rhythm.<br><span>Hear the world.</span></h1><p>Meet Vibes and Opera, two HopEra headphone series with different ways to wear them.</p><a class="btn" href="#series">Meet Vibes and Opera</a></div><small class="caption">Lifestyle concept image</small></div>
@@ -85,7 +78,7 @@
       <h3><a href="vibes.html">Vibes</a></h3>
       <p class="format">Wraparound Bone Conduction Headphones</p>
       <p>Two transducers connected by a single band that wraps behind your head.</p>
-      <p><strong>Vibes Swim · $199 USD</strong></p>
+      <p><strong>Vibes Run · $99 USD<br>Vibes Swim · $199 USD</strong></p>
       <div class="series-actions"><a class="btn" href="vibes-run.html">Explore Vibes Run</a> <a class="btn" href="vibes.html">Explore Vibes Swim</a></div>
     </article>
     <article>
@@ -110,42 +103,10 @@
   </div>
 </section>
 <section class="section scenes" id="scenes"><div class="wrap"><p class="kicker">On the Move</p><h2>Where you might wear Vibes Run</h2><div class="scene-grid"><article><h3>Morning Runs</h3><p>Take a favorite playlist along for today’s route.</p></article><article><h3>Commutes</h3><p>Catch up on a podcast while staying tuned to station announcements and street sounds.</p></article><article><h3>Outdoor Walks</h3><p>Put on a favorite track and leave room for footsteps and the breeze.</p></article></div></div></section>
-<section class="section wrap faq" id="faq"><h2>FAQ</h2><details><summary>What is the difference between Vibes and Opera?</summary><p>Vibes is a one-piece bone conduction headset with a band behind the head. Opera has two separate earpieces that you put on one at a time.</p></details><details><summary>How does bone conduction work?</summary><p>The transducers turn audio signals into vibrations that travel through the bones of your skull to your inner ear.</p></details><details><summary>Can I hear my surroundings while listening?</summary><p>Keeping your ear canals open lets surrounding sounds reach your ears. How much you hear depends on playback volume and background noise.</p></details><details><summary>Where can I find models, specs, and pricing?</summary><p>Vibes Swim is listed at $199 USD and Opera at $159 USD. Visit each product page for details. Full specifications and release dates are still to be announced.</p></details></section>
+<section class="section wrap faq" id="faq"><h2>FAQ</h2><details><summary>What is the difference between Vibes and Opera?</summary><p>Vibes is a one-piece bone conduction headset with a band behind the head. Opera has two separate earpieces that you put on one at a time.</p></details><details><summary>How does bone conduction work?</summary><p>The transducers turn audio signals into vibrations that travel through the bones of your skull to your inner ear.</p></details><details><summary>Can I hear my surroundings while listening?</summary><p>Keeping your ear canals open lets surrounding sounds reach your ears. How much you hear depends on playback volume and background noise.</p></details><details><summary>Where can I find models, specs, and pricing?</summary><p>Vibes Run is $99 USD, Vibes Swim is $199 USD, and Opera is $159 USD. Visit each product page for details. Full specifications and release dates are still to be announced.</p></details></section>
 </main>
-<footer class="footer"><div class="wrap"><a class="logo" href="#top">Hop<i>Era</i></a><small>© 2026 HopEra · Product Concept</small><a href="#top">Back to Top</a></div></footer>
+<footer class="footer"><div class="wrap"><a class="logo" href="#top">Hop<i>Era</i></a><small>© 2026 HopEra · Product Concept</small><div class="home-footer-links"><a href="support.html">Help Center</a><a href="support.html#shipping">Shipping</a><a href="support.html#returns">Returns &amp; Warranty</a><a href="support.html#privacy">Privacy</a></div></div></footer>
 <script>
-const productMenu = document.querySelector('.product-menu');
-const productToggle = productMenu.querySelector('button');
-const dropdown = productMenu.querySelector('.product-dropdown');
-
-function setProductsOpen(open) {
-  productToggle.setAttribute('aria-expanded', String(open));
-  dropdown.hidden = !open;
-}
-
-productMenu.addEventListener('pointerenter', event => {
-  if (event.pointerType === 'mouse') setProductsOpen(true);
-});
-productMenu.addEventListener('pointerleave', event => {
-  if (event.pointerType === 'mouse' && !dropdown.contains(document.activeElement)) {
-    setProductsOpen(false);
-  }
-});
-productToggle.addEventListener('click', () => setProductsOpen(dropdown.hidden));
-productMenu.addEventListener('focusout', event => {
-  if (!productMenu.contains(event.relatedTarget) && !productMenu.matches(':hover')) {
-    setProductsOpen(false);
-  }
-});
-document.addEventListener('pointerdown', event => {
-  if (!productMenu.contains(event.target)) setProductsOpen(false);
-});
-document.addEventListener('keydown', event => {
-  if (event.key !== 'Escape' || dropdown.hidden) return;
-  if (productMenu.contains(document.activeElement)) productToggle.focus();
-  setProductsOpen(false);
-});
-
 const cover = document.querySelector('.hero');
 const slides = [...cover.querySelectorAll('.hero-slide')];
 const pages = [...cover.querySelectorAll('.hero-pages button')];

@@ -54,3 +54,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7891
 .shop-comparison th:first-child{width:24%}
 .shop-comparison thead th{background:#e8ede2}
 .shop-comparison thead span{display:block}
+.shop-footer{padding:24px 18px;background:#111d17;color:white}
+.shop-footer div{display:flex;flex-wrap:wrap;gap:12px 24px;width:min(100%,1200px);margin:auto}
+.store-panel{max-width:740px;padding:20px 24px;margin:22px 0;border:1px solid var(--line);border-radius:8px}
+.store-panel h2{margin:0 0 8px}
+.store-panel [hidden]{display:none}
+@media(max-width:490px){.shop-nav{gap:10px}.shop-links{gap:10px;font-size:.875rem}.shop-logo{font-size:1.4rem}}
+.shop-links{flex-wrap:wrap;align-items:center;justify-content:flex-end}

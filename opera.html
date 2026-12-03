@@ -6,11 +6,21 @@
 <title>Opera — HopEra</title>
 <link rel="stylesheet" href="shop.css">
 <script src="shop.js" defer></script>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body>
 <header><nav class="shop-nav" aria-label="Main navigation">
   <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
-  <div class="shop-links"><a href="vibes.html">Vibes Swim</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+  <div class="shop-links"><div class="product-menu">
+  <button class="product-toggle" type="button" aria-expanded="false" aria-controls="product-menu-links">Products <span aria-hidden="true"></span></button>
+  <div class="product-dropdown" id="product-menu-links" hidden>
+    <div class="product-dropdown-panel">
+      <a href="vibes-run.html"><strong>Vibes Run</strong><small>Wraparound · Running</small></a>
+      <a href="vibes.html"><strong>Vibes Swim</strong><small>Wraparound · Swimming</small></a>
+      <a href="opera.html" aria-current="page"><strong>Opera</strong><small>Two-piece fit</small></a>
+    </div>
+  </div>
+</div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
 <a href="index.html#series">All Products</a>
@@ -33,5 +43,12 @@
     </div>
   </article>
 </main>
+<footer class="shop-footer"><div>
+  <a href="support.html">Help Center</a>
+  <a href="support.html#shipping">Shipping</a>
+  <a href="support.html#returns">Returns &amp; Warranty</a>
+  <a href="support.html#privacy">Privacy</a>
+  <a href="account.html#orders">Orders</a>
+</div></footer>
 </body>
 </html>

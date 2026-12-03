@@ -6,22 +6,46 @@
 <title>Vibes Run — HopEra</title>
 <link rel="stylesheet" href="shop.css">
 <script src="shop.js" defer></script>
+<link rel="stylesheet" href="navigation.css">
 </head>
 <body>
 <header><nav class="shop-nav" aria-label="Main navigation">
   <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
-  <div class="shop-links"><a href="vibes.html">Vibes Swim</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+  <div class="shop-links"><div class="product-menu">
+  <button class="product-toggle" type="button" aria-expanded="false" aria-controls="product-menu-links">Products <span aria-hidden="true"></span></button>
+  <div class="product-dropdown" id="product-menu-links" hidden>
+    <div class="product-dropdown-panel">
+      <a href="vibes-run.html" aria-current="page"><strong>Vibes Run</strong><small>Wraparound · Running</small></a>
+      <a href="vibes.html"><strong>Vibes Swim</strong><small>Wraparound · Swimming</small></a>
+      <a href="opera.html"><strong>Opera</strong><small>Two-piece fit</small></a>
+    </div>
+  </div>
+</div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
 <a href="index.html#series">All Products</a>
   <article class="shop-product">
-    <figure><img src="vibes-run.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption>Vibes Run concept rendering</figcaption></figure>
+    <figure><img data-run-image src="vibes-run.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption data-run-caption>Vibes Run in Black · Concept rendering</figcaption></figure>
     <div>
       <h1>Vibes <span class="shop-use">Run</span></h1>
       <p>Wraparound bone conduction headphones concept for running and outdoor training.</p>
       <a href="#comparison">Compare Vibes Run and Vibes Swim</a>
       <p><strong>Wraparound Bone Conduction Headphones</strong></p>
-      <p class="muted">Pricing to be announced.</p>
+      <p class="shop-price">$99 <span class="muted">USD</span></p>
+      <form class="shop-options" data-product-form="vibes-run">
+      <fieldset class="shop-colors" data-run-finishes>
+        <legend>Color <span class="shop-color-name" data-run-selected>Black</span></legend>
+        <div class="shop-swatches">
+          <label><input type="radio" name="color" value="Black" checked><span style="--swatch:#212529"></span>Black</label>
+          <label><input type="radio" name="color" value="Solar Orange"><span style="--swatch:#e76523"></span>Solar Orange</label>
+        </div>
+      </fieldset>
+        <div class="shop-purchase">
+          <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
+          <button class="shop-btn" type="submit">Add to Cart</button>
+        </div>
+      </form>
+      <p class="shop-status" role="status" data-cart-status></p>
       <p>Vibes Run brings both sides together in a single wraparound headset. The connecting band follows the back of the head, and the transducers rest just in front of your ears to transmit sound through vibration. The open-ear fit leaves your ear canals clear.</p>
       <p><strong>Fit</strong> · One-piece headset with ear hooks and a rear connecting band.</p>
       
@@ -46,5 +70,12 @@
     <p class="muted">Bluetooth can be unreliable underwater. Swim Mode is intended to play music stored on the headset. <a href="https://help.shokz.com/s/topic/0TOVW000000Al2T4AS/hcp-model-openswim-pro">How Shokz handles underwater playback</a></p>
   </section>
 </main>
+<footer class="shop-footer"><div>
+  <a href="support.html">Help Center</a>
+  <a href="support.html#shipping">Shipping</a>
+  <a href="support.html#returns">Returns &amp; Warranty</a>
+  <a href="support.html#privacy">Privacy</a>
+  <a href="account.html#orders">Orders</a>
+</div></footer>
 </body>
 </html>

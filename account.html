@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Account — HopEra</title>
+<link rel="stylesheet" href="shop.css">
+<script src="shop.js" defer></script>
+<script src="store-preview.js" defer></script>
+<link rel="stylesheet" href="navigation.css">
+</head>
+<body>
+<header><nav class="shop-nav" aria-label="Main navigation">
+  <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
+  <div class="shop-links"><div class="product-menu">
+  <button class="product-toggle" type="button" aria-expanded="false" aria-controls="product-menu-links">Products <span aria-hidden="true"></span></button>
+  <div class="product-dropdown" id="product-menu-links" hidden>
+    <div class="product-dropdown-panel">
+      <a href="vibes-run.html"><strong>Vibes Run</strong><small>Wraparound · Running</small></a>
+      <a href="vibes.html"><strong>Vibes Swim</strong><small>Wraparound · Swimming</small></a>
+      <a href="opera.html"><strong>Opera</strong><small>Two-piece fit</small></a>
+    </div>
+  </div>
+</div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+</nav></header>
+<main class="shop-wrap">
+<h1>Account</h1>
+<section class="store-panel" aria-labelledby="signin">
+  <h2 id="signin">Sign-In Preview</h2>
+  <p>Use the demo profile to explore the account experience. This preview uses the current browser tab and asks for no credentials.</p>
+  <button class="shop-btn" type="button" data-demo-account>Continue as Demo Customer</button>
+  <p role="status" data-demo-status></p>
+</section>
+<section class="store-panel" id="orders">
+  <h2>Order History</h2>
+  <div data-demo-orders hidden><p data-demo-order-summary></p></div>
+  <p data-no-demo-orders>Sign in to the demo profile to view your demo order history.</p>
+  <a href="cart.html">View Cart</a>
+</section>
+</main>
+<footer class="shop-footer"><div>
+  <a href="support.html">Help Center</a>
+  <a href="support.html#shipping">Shipping</a>
+  <a href="support.html#returns">Returns &amp; Warranty</a>
+  <a href="support.html#privacy">Privacy</a>
+  <a href="account.html#orders">Orders</a>
+</div></footer>
+</body>
+</html>

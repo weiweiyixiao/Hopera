@@ -4,7 +4,11 @@ const products = {
 };
 const vibesFinishes = {
   Black: 'vibes-swim.jpg',
-  'Pearl White': 'vibes-swim-pearl-white.jpg'
+  'Rosé Pearl': 'vibes-swim-rose-pearl.jpg'
+};
+const runImages = {
+  Black: 'vibes-run.jpg',
+  'Solar Orange': 'vibes-run-solar-orange-selected.png'
 };
 const vibesStorage = ['8 GB', '16 GB', '32 GB'];
 const variants = Object.fromEntries(
@@ -13,6 +17,11 @@ const variants = Object.fromEntries(
     { ...products.vibes, image, id: 'vibes', detail: color + ' / ' + storage }
   ]))
 );
+for (const [color, image] of Object.entries(runImages)) {
+  variants['vibes-run|' + color] = {
+    name: 'Vibes Run', price: 99, image, id: 'vibes-run', detail: color
+  };
+}
 variants.opera = { ...products.opera, id: 'opera' };
 // Cart entries created before configuration was available had no selected storage.
 variants.vibes = { ...products.vibes, id: 'vibes', detail: 'Configuration not selected' };
@@ -26,7 +35,8 @@ const status = document.querySelector('[data-cart-status]');
 function loadCart() {
   const saved = JSON.parse(localStorage.getItem(storageKey) || '{}') || {};
   return Object.fromEntries(Object.keys(variants).flatMap(id => {
-    const quantity = saved[id];
+    const previousId = id.replace('|Rosé Pearl|', '|Pearl White|');
+    const quantity = saved[id] ?? saved[previousId];
     return Number.isInteger(quantity) && quantity > 0
       ? [[id, Math.min(quantity, maxQuantity)]]
       : [];
@@ -129,9 +139,10 @@ document.querySelectorAll('[data-product-form]').forEach(form => {
     const data = new FormData(form);
     const productId = form.dataset.productForm;
     const quantity = Number(data.get('quantity'));
-    const id = productId === 'vibes'
-      ? [productId, data.get('color'), data.get('storage')].join('|')
-      : productId;
+    const optionKey = [productId];
+    if (data.has('color')) optionKey.push(data.get('color'));
+    if (data.has('storage')) optionKey.push(data.get('storage'));
+    const id = optionKey.join('|');
     if (!Object.hasOwn(variants, id) || !Number.isInteger(quantity)
         || quantity < 1 || quantity > maxQuantity) return;
     updateCart(id, current => current + quantity,
@@ -153,3 +164,54 @@ window.addEventListener('storage', event => {
   if (event.key === storageKey || event.key === null) refreshCart();
 });
 refreshCart();
+
+const runFinishes = document.querySelector('[data-run-finishes]');
+if (runFinishes) {
+  const image = document.querySelector('[data-run-image]');
+  const caption = document.querySelector('[data-run-caption]');
+  const selected = runFinishes.querySelector('[data-run-selected]');
+  function showRunFinish() {
+    const option = runFinishes.querySelector('input:checked');
+    image.src = runImages[option.value];
+    image.alt = 'Vibes Run bone conduction headphones in ' + option.value + ', concept rendering';
+    caption.textContent = 'Vibes Run in ' + option.value + ' · Concept rendering';
+    selected.textContent = option.value;
+  }
+  runFinishes.addEventListener('change', showRunFinish);
+  window.addEventListener('pageshow', showRunFinish);
+  showRunFinish();
+}
+
+const productMenu = document.querySelector('.product-menu');
+if (productMenu) {
+  const productToggle = productMenu.querySelector('button');
+  const dropdown = productMenu.querySelector('.product-dropdown');
+
+  function setProductsOpen(open) {
+    productToggle.setAttribute('aria-expanded', String(open));
+    dropdown.hidden = !open;
+  }
+
+  productMenu.addEventListener('pointerenter', event => {
+    if (event.pointerType === 'mouse') setProductsOpen(true);
+  });
+  productMenu.addEventListener('pointerleave', event => {
+    if (event.pointerType === 'mouse' && !dropdown.contains(document.activeElement)) {
+      setProductsOpen(false);
+    }
+  });
+  productToggle.addEventListener('click', () => setProductsOpen(dropdown.hidden));
+  productMenu.addEventListener('focusout', event => {
+    if (!productMenu.contains(event.relatedTarget) && !productMenu.matches(':hover')) {
+      setProductsOpen(false);
+    }
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!productMenu.contains(event.target)) setProductsOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || dropdown.hidden) return;
+    if (productMenu.contains(document.activeElement)) productToggle.focus();
+    setProductsOpen(false);
+  });
+}
