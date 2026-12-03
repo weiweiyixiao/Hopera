@@ -23,17 +23,17 @@
 </div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
-<a href="index.html#series">All Products</a>
+<a class="shop-back" href="index.html#series">All Products</a>
   <article class="shop-product">
     <figure><img data-vibes-finish src="vibes-swim.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption data-finish-caption>Vibes Swim in Black · Concept rendering</figcaption></figure>
-    <div>
-      <h1>Vibes <span class="shop-use">Swim</span></h1>
-      <p>Wraparound bone conduction headphones designed around phone-free pool listening.</p>
-      <a href="#comparison">Compare Vibes Run and Vibes Swim</a>
-      <p><strong>Wraparound Bone Conduction Headphones</strong></p>
-      <p class="shop-price">$199 <span class="muted">USD</span></p>
-      <p>Vibes brings both sides together in a single wraparound headset. The connecting band follows the back of the head, and the transducers rest just in front of your ears to transmit sound through vibration. The open-ear fit leaves your ear canals clear.</p>
-      <p><strong>Fit</strong> · One-piece headset with ear hooks and a rear connecting band.</p>
+    <div class="shop-product-details">
+      <header class="shop-product-intro">
+        <p class="shop-product-kicker">For the pool</p>
+        <h1>Vibes Swim</h1>
+        <p class="shop-product-description">A wraparound bone conduction headset designed to play music from onboard storage during pool sessions.</p>
+      </header>
+      <div class="shop-buy">
+        <p class="shop-price">$199 <span class="muted">USD</span></p>
       <form class="shop-options" data-product-form="vibes">
         <fieldset class="shop-colors">
           <legend>Color <span class="shop-color-name" data-selected-color>Black</span></legend>
@@ -50,13 +50,29 @@
             <label><input type="radio" name="storage" value="32 GB"><span>32 GB</span></label>
           </div>
         </fieldset>
-        <p class="muted shop-config-note">Concept options. Final finishes, storage, and availability are pending confirmation.</p>
         <div class="shop-purchase">
           <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
           <button class="shop-btn" type="submit">Add to Cart</button>
         </div>
       </form>
-      <p class="shop-status" role="status" data-cart-status></p>
+        <p class="shop-status" role="status" data-cart-status></p>
+      </div>
+      <p class="muted shop-config-note">Finishes, storage, and availability are pending confirmation.</p>
+      <a class="shop-compare-link" href="#comparison">Compare Run and Swim</a>
+      <div class="shop-disclosures">
+        <details>
+          <summary>Description</summary>
+          <p>Vibes Swim is designed for laps with music loaded onto the headset before you get in the pool. The wraparound band connects both sides in a single piece.</p>
+        </details>
+        <details>
+          <summary>Features</summary>
+          <ul>
+            <li>Planned Swim Mode turns off Bluetooth and plays stored audio.</li>
+            <li>Onboard music storage options include 8 GB, 16 GB, and 32 GB.</li>
+            <li>Heavy rain and pool use are design targets. Swimming depth and duration are pending testing.</li>
+          </ul>
+        </details>
+      </div>
     </div>
   </article>
   <section class="shop-comparison" id="comparison" aria-labelledby="comparison-title">

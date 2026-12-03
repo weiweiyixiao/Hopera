@@ -23,23 +23,39 @@
 </div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
-<a href="index.html#series">All Products</a>
+<a class="shop-back" href="index.html#series">All Products</a>
   <article class="shop-product">
     <figure><img src="opera.jpg" alt="Opera two-piece bone conduction headphones concept rendering"><figcaption>Opera concept rendering</figcaption></figure>
-    <div>
-      <h1>Opera</h1>
-      <p><strong>Two-Piece Bone Conduction Headphones</strong></p>
-      <p class="shop-price">$159 <span class="muted">USD</span></p>
-      <p>Opera uses two independently worn bone conduction earpieces. Place one over each ear, with the contact pads resting just ahead of the ears. Each side sits on its own, leaving the back of your head free of a connecting band.</p>
-      <p><strong>Fit</strong> · Two separate earpieces, one for each ear.</p>
+    <div class="shop-product-details">
+      <header class="shop-product-intro">
+        <p class="shop-product-kicker">Two-piece design</p>
+        <h1>Opera</h1>
+        <p class="shop-product-description">Two bone conduction earpieces that you wear independently, one over each ear.</p>
+      </header>
+      <div class="shop-buy">
+        <p class="shop-price">$159 <span class="muted">USD</span></p>
       <form class="shop-options" data-product-form="opera">
-        
         <div class="shop-purchase">
           <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
           <button class="shop-btn" type="submit">Add to Cart</button>
         </div>
       </form>
-      <p class="shop-status" role="status" data-cart-status></p>
+        <p class="shop-status" role="status" data-cart-status></p>
+      </div>
+      <div class="shop-disclosures">
+        <details>
+          <summary>Description</summary>
+          <p>Put on each Opera earpiece individually, positioning its contact pad just ahead of the ear. The two pieces leave the back of your head free of a connecting band.</p>
+        </details>
+        <details>
+          <summary>Features</summary>
+          <ul>
+            <li>Separate left and right earpieces.</li>
+            <li>Bone conduction contact pads sit ahead of the ears.</li>
+            <li>Open-ear fit leaves the ear canals clear.</li>
+          </ul>
+        </details>
+      </div>
     </div>
   </article>
 </main>

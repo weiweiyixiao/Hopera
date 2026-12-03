@@ -23,32 +23,47 @@
 </div><a href="account.html">Account</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
-<a href="index.html#series">All Products</a>
+<a class="shop-back" href="index.html#series">All Products</a>
   <article class="shop-product">
     <figure><img data-run-image src="vibes-run.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption data-run-caption>Vibes Run in Black · Concept rendering</figcaption></figure>
-    <div>
-      <h1>Vibes <span class="shop-use">Run</span></h1>
-      <p>Wraparound bone conduction headphones concept for running and outdoor training.</p>
-      <a href="#comparison">Compare Vibes Run and Vibes Swim</a>
-      <p><strong>Wraparound Bone Conduction Headphones</strong></p>
-      <p class="shop-price">$99 <span class="muted">USD</span></p>
+    <div class="shop-product-details">
+      <header class="shop-product-intro">
+        <p class="shop-product-kicker">For the road</p>
+        <h1>Vibes Run</h1>
+        <p class="shop-product-description">Open-ear bone conduction headphones for running and outdoor training, with a one-piece band that wraps behind your head.</p>
+      </header>
+      <div class="shop-buy">
+        <p class="shop-price">$99 <span class="muted">USD</span></p>
       <form class="shop-options" data-product-form="vibes-run">
-      <fieldset class="shop-colors" data-run-finishes>
-        <legend>Color <span class="shop-color-name" data-run-selected>Black</span></legend>
-        <div class="shop-swatches">
-          <label><input type="radio" name="color" value="Black" checked><span style="--swatch:#212529"></span>Black</label>
-          <label><input type="radio" name="color" value="Solar Orange"><span style="--swatch:#e76523"></span>Solar Orange</label>
-        </div>
-      </fieldset>
+        <fieldset class="shop-colors" data-run-finishes>
+          <legend>Color <span class="shop-color-name" data-run-selected>Black</span></legend>
+          <div class="shop-swatches">
+            <label><input type="radio" name="color" value="Black" checked><span style="--swatch:#212529"></span>Black</label>
+            <label><input type="radio" name="color" value="Solar Orange"><span style="--swatch:#e76523"></span>Solar Orange</label>
+          </div>
+        </fieldset>
         <div class="shop-purchase">
           <label>Quantity <input type="number" name="quantity" min="1" max="99" step="1" value="1" required></label>
           <button class="shop-btn" type="submit">Add to Cart</button>
         </div>
       </form>
-      <p class="shop-status" role="status" data-cart-status></p>
-      <p>Vibes Run brings both sides together in a single wraparound headset. The connecting band follows the back of the head, and the transducers rest just in front of your ears to transmit sound through vibration. The open-ear fit leaves your ear canals clear.</p>
-      <p><strong>Fit</strong> · One-piece headset with ear hooks and a rear connecting band.</p>
-      
+        <p class="shop-status" role="status" data-cart-status></p>
+      </div>
+      <a class="shop-compare-link" href="#comparison">Compare Run and Swim</a>
+      <div class="shop-disclosures">
+        <details>
+          <summary>Description</summary>
+          <p>The Vibes Run band sits behind the head, with transducers positioned just ahead of each ear. The open-ear fit leaves your ear canals clear while you listen.</p>
+        </details>
+        <details>
+          <summary>Features</summary>
+          <ul>
+            <li>Bluetooth streaming from your phone on land.</li>
+            <li>Designed for running and outdoor training, with sweat and light rain as design targets.</li>
+            <li>Available to preview in Black and Solar Orange.</li>
+          </ul>
+        </details>
+      </div>
     </div>
   </article>
   <section class="shop-comparison" id="comparison" aria-labelledby="comparison-title">
