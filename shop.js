@@ -1,13 +1,16 @@
 const products = {
-  vibes: { name: 'Vibes', price: 199, image: 'product.jpg' },
+  vibes: { name: 'Vibes Swim', price: 199, image: 'vibes-swim.jpg' },
   opera: { name: 'Opera', price: 159, image: 'opera.jpg' }
 };
-const vibesColors = ['Black', 'Red', 'Yellow', 'White', 'Orange', 'Blue', 'Gray'];
-const vibesStorage = ['16 GB', '32 GB'];
+const vibesFinishes = {
+  Black: 'vibes-swim.jpg',
+  'Pearl White': 'vibes-swim-pearl-white.jpg'
+};
+const vibesStorage = ['8 GB', '16 GB', '32 GB'];
 const variants = Object.fromEntries(
-  vibesColors.flatMap(color => vibesStorage.map(storage => [
+  Object.entries(vibesFinishes).flatMap(([color, image]) => vibesStorage.map(storage => [
     ['vibes', color, storage].join('|'),
-    { ...products.vibes, id: 'vibes', detail: color + ' / ' + storage }
+    { ...products.vibes, image, id: 'vibes', detail: color + ' / ' + storage }
   ]))
 );
 variants.opera = { ...products.opera, id: 'opera' };
@@ -107,8 +110,14 @@ function updateCart(id, getQuantity, message, focusSelector) {
 document.querySelectorAll('[data-product-form]').forEach(form => {
   const selectedColor = form.querySelector('[data-selected-color]');
   if (selectedColor) {
+    const image = document.querySelector('[data-vibes-finish]');
+    const caption = document.querySelector('[data-finish-caption]');
     const showColor = () => {
-      selectedColor.textContent = form.elements.color.value;
+      const color = form.elements.color.value;
+      selectedColor.textContent = color;
+      image.src = vibesFinishes[color];
+      image.alt = 'Vibes Swim bone conduction headphones in ' + color + ', concept rendering';
+      caption.textContent = 'Vibes Swim in ' + color + ' · Concept rendering';
     };
     form.addEventListener('change', showColor);
     window.addEventListener('pageshow', showColor);

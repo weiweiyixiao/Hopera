@@ -39,10 +39,18 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7891
 .shop-swatches span::after{content:"";width:27px;height:27px;border-radius:50%;border:1px solid #0004;background:var(--swatch)}
 .shop-swatches input:checked + span{border-color:#4f672b}
 .shop-swatches input:focus-visible + span,.shop-storage-options input:focus-visible + span{outline:3px solid #789125;outline-offset:3px}
-.shop-storage-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:360px}
+.shop-storage-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:360px}
 .shop-storage-options span{display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 12px;border:2px solid var(--line);border-radius:10px;background:white}
 .shop-storage-options input:checked + span{border-color:#4f672b;background:#eaf0df}
 .shop-options input[type=number]{display:block;min-height:44px;border:1px solid #7e8a7b;border-radius:5px;background:white;color:var(--ink);padding:5px 8px;font:inherit}
 .shop-options input[type=number]{width:76px}
 .shop-purchase{display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px}
 .shop-config-note{margin:8px 0 14px}
+.shop-use{display:block;margin-top:8px;color:#51614f;font-size:.42em;letter-spacing:-.035em}
+.shop-comparison{margin-top:56px}
+.shop-comparison h2{margin:0;font-size:clamp(1.8rem,4vw,2.8rem);letter-spacing:-.045em}
+.shop-comparison table{width:100%;border-collapse:collapse;table-layout:fixed}
+.shop-comparison th,.shop-comparison td{text-align:left;vertical-align:top;padding:12px clamp(6px,1.5vw,18px);border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.shop-comparison th:first-child{width:24%}
+.shop-comparison thead th{background:#e8ede2}
+.shop-comparison thead span{display:block}

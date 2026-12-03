@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vibes — HopEra</title>
+<title>Vibes Swim — HopEra</title>
 <link rel="stylesheet" href="shop.css">
 <script src="shop.js" defer></script>
 </head>
 <body>
 <header><nav class="shop-nav" aria-label="Main navigation">
   <a class="shop-logo" href="index.html">Hop<span>Era</span></a>
-  <div class="shop-links"><a href="vibes.html">Vibes</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
+  <div class="shop-links"><a href="vibes.html">Vibes Swim</a><a href="opera.html">Opera</a><a class="shop-cart-link" href="cart.html">Cart (<span data-cart-count>0</span>)</a></div>
 </nav></header>
 <main class="shop-wrap">
 <a href="index.html#series">All Products</a>
   <article class="shop-product">
-    <figure><img src="product.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption>Vibes concept rendering</figcaption></figure>
+    <figure><img data-vibes-finish src="vibes-swim.jpg" alt="Vibes wraparound bone conduction headphones concept rendering"><figcaption data-finish-caption>Vibes Swim in Black · Concept rendering</figcaption></figure>
     <div>
-      <h1>Vibes</h1>
+      <h1>Vibes <span class="shop-use">Swim</span></h1>
+      <p>Wraparound bone conduction headphones designed around phone-free pool listening.</p>
+      <a href="#comparison">Compare Vibes Run and Vibes Swim</a>
       <p><strong>Wraparound Bone Conduction Headphones</strong></p>
       <p class="shop-price">$199 <span class="muted">USD</span></p>
       <p>Vibes brings both sides together in a single wraparound headset. The connecting band follows the back of the head, and the transducers rest just in front of your ears to transmit sound through vibration. The open-ear fit leaves your ear canals clear.</p>
@@ -27,17 +29,13 @@
           <legend>Color <span class="shop-color-name" data-selected-color>Black</span></legend>
           <div class="shop-swatches">
             <label><input type="radio" name="color" value="Black" checked><span style="--swatch:#212529"></span>Black</label>
-            <label><input type="radio" name="color" value="Red"><span style="--swatch:#c5293a"></span>Red</label>
-            <label><input type="radio" name="color" value="Yellow"><span style="--swatch:#f5d43f"></span>Yellow</label>
-            <label><input type="radio" name="color" value="White"><span style="--swatch:#fff"></span>White</label>
-            <label><input type="radio" name="color" value="Orange"><span style="--swatch:#f27c2a"></span>Orange</label>
-            <label><input type="radio" name="color" value="Blue"><span style="--swatch:#2875c9"></span>Blue</label>
-            <label><input type="radio" name="color" value="Gray"><span style="--swatch:#838d93"></span>Gray</label>
+            <label><input type="radio" name="color" value="Pearl White"><span style="--swatch:#f2efe6"></span>Pearl White</label>
           </div>
         </fieldset>
         <fieldset class="shop-storage">
           <legend>Onboard Music Storage</legend>
           <div class="shop-storage-options">
+            <label><input type="radio" name="storage" value="8 GB"><span>8 GB</span></label>
             <label><input type="radio" name="storage" value="16 GB" checked><span>16 GB</span></label>
             <label><input type="radio" name="storage" value="32 GB"><span>32 GB</span></label>
           </div>
@@ -51,6 +49,24 @@
       <p class="shop-status" role="status" data-cart-status></p>
     </div>
   </article>
+  <section class="shop-comparison" id="comparison" aria-labelledby="comparison-title">
+    <h2 id="comparison-title">Vibes Run vs. Vibes Swim</h2>
+    <p id="comparison-note">These are prototype design targets. Water resistance, controls, battery life, and supported audio formats are pending validation.</p>
+    <table aria-labelledby="comparison-title" aria-describedby="comparison-note">
+      <thead><tr><th scope="col">Feature</th><th scope="col"><a href="vibes-run.html#comparison">Vibes Run</a></th><th scope="col">Vibes Swim</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Best for</th><td>Running, jogging, and outdoor training</td><td>Pool laps and swim training</td></tr>
+        <tr><th scope="row">Rain exposure target</th><td>Sweat and light rain</td><td>Heavy rain</td></tr>
+        <tr><th scope="row">Pool use</th><td>Land use only</td><td>Pool swimming is the design target. Depth and duration are pending testing.</td></tr>
+        <tr><th scope="row">Bluetooth</th><td>Phone streaming on land</td><td>Bluetooth on land. Swim Mode is intended to turn Bluetooth off.</td></tr>
+        <tr><th scope="row">Listening without a phone</th><td>Phone-based playback is the intended setup</td><td>Play preloaded audio from onboard storage in Swim Mode</td></tr>
+        <tr><th scope="row">Onboard music storage</th><td>No onboard music storage planned</td><td>8 GB, 16 GB, or 32 GB concept options</td></tr>
+        <tr><th scope="row">Fit</th><td>One wraparound band. Fit with running glasses to be evaluated.</td><td>One wraparound band. Fit with goggles and a swim cap to be evaluated.</td></tr>
+        <tr><th scope="row">Controls</th><td>Playback controls for use on the move</td><td>On-headset controls for switching modes and playing stored tracks without a phone</td></tr>
+      </tbody>
+    </table>
+    <p class="muted">Bluetooth can be unreliable underwater. Swim Mode is intended to play music stored on the headset. <a href="https://help.shokz.com/s/topic/0TOVW000000Al2T4AS/hcp-model-openswim-pro">How Shokz handles underwater playback</a></p>
+  </section>
 </main>
 </body>
 </html>
