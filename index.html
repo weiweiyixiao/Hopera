@@ -29,6 +29,20 @@
 @media(max-width:740px){.nav{gap:8px}.links{display:flex;gap:0}.links>a{display:none}}
 .nav-actions,.home-footer-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
 @media(max-width:430px){.nav-actions{gap:8px}.nav-actions .btn{padding-inline:10px}.nav-actions a{font-size:.85rem}}
+.quick-buy{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);overflow:hidden;border-radius:14px;background:#17271d;color:var(--paper)}
+.quick-buy figure{position:relative;display:grid;place-items:center;min-width:0;margin:0;padding:clamp(16px,3vw,40px);background:#cbd9c7}
+.quick-buy figure img{display:block;width:100%;max-width:640px;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:6px}
+.quick-buy figcaption{position:absolute;right:12px;bottom:9px;margin:0;padding:2px 6px;border-radius:3px;background:#eef3e6;color:#35443a}
+.quick-buy-content{align-self:center;padding:clamp(24px,4.5vw,64px)}
+.quick-buy-content h2{margin:0 0 12px}
+.quick-buy-description,.quick-buy-note{color:#d4dfd1;margin:0}
+.quick-buy-selection{display:flex;flex-wrap:wrap;gap:16px 28px;margin:20px 0;padding:14px 0;border-block:1px solid #566856}
+.quick-buy-selection dt{color:#d4dfd1;font-size:.875rem}
+.quick-buy-selection dd{margin:0;font-weight:750}
+.quick-buy-actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px 18px}
+.quick-buy-details{text-decoration:underline;text-underline-offset:4px}
+.quick-buy-note{margin-top:12px;font-size:.875rem}
+@media(max-width:740px){.quick-buy{grid-template-columns:minmax(0,1fr)}}
 </style>
 <script src="shop.js" defer></script>
 <link rel="stylesheet" href="navigation.css">
@@ -90,7 +104,24 @@
     </article>
   </div>
 </section>
-<section class="section wrap product-grid" id="product"><figure><img src="product.jpg" alt="Concept rendering of charcoal bone conduction headphones with a wraparound band" loading="lazy"><figcaption>Vibes concept rendering</figcaption></figure><div><p class="kicker">Vibes Design</p><h2>Vibes</h2><p class="bodycopy">Vibes is a one-piece bone conduction headset. Slip the ear hooks over both ears and position the band behind your head. The transducers sit just in front of your ears, leaving your ear canals open.</p><ul class="features"><li><strong>In Front of the Ear</strong><span>Each transducer rests against the skin just ahead of the ear.</span></li><li><strong>Wraparound Fit</strong><span>Ear hooks follow the shape of your ears, and a connecting band wraps around the back of your head.</span></li></ul></div></section>
+<section class="section wrap" id="product" aria-labelledby="quick-buy-title">
+  <div class="quick-buy">
+    <figure>
+      <img src="vibes-run.jpg" alt="Black Vibes Run concept with lime accents" width="1250" height="833" loading="lazy">
+      <figcaption>Concept rendering</figcaption>
+    </figure>
+    <div class="quick-buy-content">
+      <h2 id="quick-buy-title">Vibes Run</h2>
+      <p class="quick-buy-description">Open-ear bone conduction headphones for running, with a one-piece wraparound fit.</p>
+      <dl class="quick-buy-selection"><div><dt>Color</dt><dd>Black</dd></div><div><dt>Price</dt><dd>$99 USD</dd></div></dl>
+      <div class="quick-buy-actions">
+        <a class="btn" href="checkout.html?buy=vibes-run-black">Buy Now · Preview</a>
+        <a class="quick-buy-details" href="vibes-run.html">View product details</a>
+      </div>
+      <p class="quick-buy-note">Checkout preview. No payment is collected.</p>
+    </div>
+  </div>
+</section>
 <section class="section wrap product-grid" id="opera" aria-labelledby="opera-title">
   <figure>
     <img src="opera.jpg" alt="Concept rendering of two separate graphite Opera bone conduction earpieces with flat contact pads" loading="lazy">

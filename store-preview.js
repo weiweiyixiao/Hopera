@@ -43,11 +43,19 @@ if (accountButton) {
 if (checkoutButton) {
   const items = document.querySelector('[data-checkout-items]');
   const total = document.querySelector('[data-checkout-total]');
+  const quickBuy = new URLSearchParams(window.location.search).get('buy') === 'vibes-run-black';
+  if (quickBuy) {
+    document.querySelector('[data-checkout-intro]').textContent =
+      'Review your Vibes Run selection. This preview collects no payment or shipping details.';
+    const back = document.querySelector('[data-checkout-back]');
+    back.href = 'index.html#product';
+    back.textContent = 'Back to Vibes Run';
+  }
   function renderCheckout() {
     items.replaceChildren();
     checkoutButton.hidden = true;
     try {
-      const entries = Object.entries(loadCart());
+      const entries = Object.entries(quickBuy ? {'vibes-run|Black': 1} : loadCart());
       let subtotal = 0;
       for (const [id, quantity] of entries) {
         const {name, detail, price} = variants[id];

@@ -25,7 +25,7 @@
 </nav></header>
 <main class="shop-wrap">
 <h1>Checkout Preview</h1>
-<p>Try the checkout flow with your cart. The preview requests no addresses or payment details and makes no charges.</p>
+<p data-checkout-intro>Try the checkout flow with your cart. The preview requests no addresses or payment details and makes no charges.</p>
 <section class="store-panel" aria-labelledby="review">
   <h2 id="review">Order Summary</h2>
   <ul data-checkout-items></ul>
@@ -33,7 +33,7 @@
   <p>Shipping and taxes will be calculated at live checkout.</p>
   <button class="shop-btn" type="button" data-demo-checkout hidden>Place Demo Order</button>
   <p role="status" data-demo-status></p>
-  <a href="cart.html">Back to Cart</a> · <a href="account.html#orders">View Demo Order History</a>
+  <a href="cart.html" data-checkout-back>Back to Cart</a> · <a href="account.html#orders">View Demo Order History</a>
 </section>
 </main>
 <footer class="shop-footer"><div>
