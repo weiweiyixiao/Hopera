@@ -81,3 +81,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7891
 .shop-disclosures summary:focus-visible{outline:3px solid #789125;outline-offset:3px}
 .shop-disclosures p,.shop-disclosures ul{margin:0 0 15px;color:#3d4b3d}
 .shop-disclosures ul{padding-left:22px}
+.shop-finish-group{margin:12px 0 3px;color:#51614f;font-size:.875rem;font-weight:700}
+.finish-image{overflow:hidden;border-radius:8px}
+.finish-image-tile{position:relative;aspect-ratio:1}
+.finish-image-tile img{position:absolute;top:0;left:0;width:300%;max-width:none;height:auto;transform:translate(var(--tile-x),var(--tile-y));border-radius:0}
+.finish-thumbnail{width:84px;flex:none;border-radius:4px}
+.shop-cart-row .finish-image-tile img{width:300%}
+@media(max-width:660px){.finish-thumbnail{display:none}}

@@ -7,8 +7,20 @@ const vibesFinishes = {
   'Rosé Pearl': 'vibes-swim-rose-pearl.jpg'
 };
 const runImages = {
-  Black: 'vibes-run.jpg',
-  'Solar Orange': 'vibes-run-solar-orange-selected.png'
+  Black: { image: 'vibes-run.jpg' },
+  'Solar Orange': { image: 'vibes-run-solar-orange-selected.png' },
+  "Varsity Red": { image: "vibes-run-classic-colors.jpg", tile: 0 },
+  "Hunter Green": { image: "vibes-run-classic-colors.jpg", tile: 1 },
+  "Royal Blue": { image: "vibes-run-classic-colors.jpg", tile: 2 },
+  "Varsity Gold": { image: "vibes-run-classic-colors.jpg", tile: 3 },
+  "Midnight Navy": { image: "vibes-run-classic-colors.jpg", tile: 4 },
+  "Warm Ivory": { image: "vibes-run-classic-colors.jpg", tile: 5 },
+  "Neon Lime": { image: "vibes-run-neon-colors.jpg", tile: 0 },
+  "Electric Pink": { image: "vibes-run-neon-colors.jpg", tile: 1 },
+  "Electric Cyan": { image: "vibes-run-neon-colors.jpg", tile: 2 },
+  "Neon Orange": { image: "vibes-run-neon-colors.jpg", tile: 3 },
+  "Neon Lemon": { image: "vibes-run-neon-colors.jpg", tile: 4 },
+  "Graphite Lime": { image: "vibes-run-neon-colors.jpg", tile: 5 }
 };
 const vibesStorage = ['8 GB', '16 GB', '32 GB'];
 const variants = Object.fromEntries(
@@ -17,9 +29,9 @@ const variants = Object.fromEntries(
     { ...products.vibes, image, id: 'vibes', detail: color + ' / ' + storage }
   ]))
 );
-for (const [color, image] of Object.entries(runImages)) {
+for (const [color, finish] of Object.entries(runImages)) {
   variants['vibes-run|' + color] = {
-    name: 'Vibes Run', price: 99, image, id: 'vibes-run', detail: color
+    name: 'Vibes Run', price: 99, ...finish, id: 'vibes-run', detail: color
   };
 }
 variants.opera = { ...products.opera, id: 'opera' };
@@ -43,6 +55,17 @@ function loadCart() {
   }));
 }
 
+function showFinishImage(image, finish) {
+  const frame = image.parentElement;
+  const isTile = Number.isInteger(finish.tile);
+  frame.classList.toggle('finish-image-tile', isTile);
+  if (isTile) {
+    frame.style.setProperty('--tile-x', (-(finish.tile % 3) * 100 / 3) + '%');
+    frame.style.setProperty('--tile-y', (-Math.floor(finish.tile / 3) * 50) + '%');
+  }
+  image.src = finish.image;
+}
+
 function renderCart(cart) {
   const count = Object.values(cart).reduce((sum, quantity) => sum + quantity, 0);
   document.querySelectorAll('[data-cart-count]').forEach(node => {
@@ -58,7 +81,7 @@ function renderCart(cart) {
   for (const [id, quantity] of Object.entries(cart)) {
     const product = variants[id];
     const row = template.content.cloneNode(true);
-    row.querySelector('img').src = product.image;
+    showFinishImage(row.querySelector('img'), product);
     const link = row.querySelector('h2 a');
     link.href = product.id + '.html';
     link.textContent = product.name;
@@ -172,7 +195,7 @@ if (runFinishes) {
   const selected = runFinishes.querySelector('[data-run-selected]');
   function showRunFinish() {
     const option = runFinishes.querySelector('input:checked');
-    image.src = runImages[option.value];
+    showFinishImage(image, runImages[option.value]);
     image.alt = 'Vibes Run bone conduction headphones in ' + option.value + ', concept rendering';
     caption.textContent = 'Vibes Run in ' + option.value + ' · Concept rendering';
     selected.textContent = option.value;
