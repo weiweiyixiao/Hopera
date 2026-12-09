@@ -4,7 +4,11 @@ const products = {
 };
 const vibesFinishes = {
   Black: 'vibes-swim.jpg',
-  'Rosé Pearl': 'vibes-swim-rose-pearl.jpg'
+  'Rosé Pearl': 'vibes-swim-rose-pearl.jpg',
+  'Coral Flash': 'vibes-swim-coral-flash.jpg',
+  'Reef Blue': 'vibes-swim-reef-blue.jpg',
+  'Citrus Lime': 'vibes-swim-citrus-lime.jpg',
+  'Imperial Jade': 'vibes-swim-imperial-jade.jpg'
 };
 const runImages = {
   Black: { image: 'vibes-run.jpg' },
@@ -32,6 +36,15 @@ const variants = Object.fromEntries(
 for (const [color, finish] of Object.entries(runImages)) {
   variants['vibes-run|' + color] = {
     name: 'Vibes Run', price: 99, ...finish, id: 'vibes-run', detail: color
+  };
+}
+const replacementFees = { 'vibes-run': 6.99, vibes: 9.99 };
+for (const [id, variant] of Object.entries(variants)) {
+  const fee = replacementFees[variant.id];
+  variants[id + '|replacement-plan'] = {
+    ...variant,
+    price: (Math.round(variant.price * 100) + Math.round(fee * 100)) / 100,
+    detail: variant.detail + ' · 1-Year Replacement Plan'
   };
 }
 variants.opera = { ...products.opera, id: 'opera' };
@@ -165,6 +178,7 @@ document.querySelectorAll('[data-product-form]').forEach(form => {
     const optionKey = [productId];
     if (data.has('color')) optionKey.push(data.get('color'));
     if (data.has('storage')) optionKey.push(data.get('storage'));
+    if (data.has('protection')) optionKey.push(data.get('protection'));
     const id = optionKey.join('|');
     if (!Object.hasOwn(variants, id) || !Number.isInteger(quantity)
         || quantity < 1 || quantity > maxQuantity) return;

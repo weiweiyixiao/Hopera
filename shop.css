@@ -88,3 +88,9 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #7891
 .finish-thumbnail{width:84px;flex:none;border-radius:4px}
 .shop-cart-row .finish-image-tile img{width:300%}
 @media(max-width:660px){.finish-thumbnail{display:none}}
+.shop-protection{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start;gap:10px;padding:13px 12px;margin:0 0 16px;border:1px solid var(--line);border-radius:8px;background:#fff;cursor:pointer}
+.shop-protection:has(input:checked){border-color:#4f672b;background:#edf2e2}
+.shop-protection input{width:18px;height:18px;margin:3px 0 0;accent-color:#4f672b}
+.shop-protection-copy,.shop-protection-price{display:grid;gap:2px;font-size:.9rem}
+.shop-protection-copy span,.shop-protection-price small{color:#51614f;font-weight:400}
+.shop-protection-price{text-align:right;white-space:nowrap}
